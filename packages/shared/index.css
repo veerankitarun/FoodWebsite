@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #FFFBF5;
+    color: #2A1C12;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+}
+
+.food-card-shadow {
+  box-shadow: 0 8px 24px -12px rgba(42, 28, 18, 0.14);
+}
